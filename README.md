@@ -14,11 +14,11 @@ x install OfficeCLI
 
 ## Code insight
 
-Total: **267,507** lines of code across **751** files in the top 5 languages.
+Total: **267,614** lines of code across **751** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 197,031 | 69,311 | 17,354 | 371 |
+| CSharp | 197,138 | 69,369 | 17,364 | 371 |
 | Json | 25,890 | 0 | 1 | 156 |
 | Sh | 23,305 | 5,423 | 3,971 | 127 |
 | Python | 16,464 | 3,620 | 2,576 | 88 |
@@ -33,27 +33,27 @@ Total: **267,507** lines of code across **751** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.163` (2026-11-20)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-11-30
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,688 · **Forks**: 2,309 · **Open issues**: 329 · **Contributors**: 23
+- **Stars**: 33,715 · **Forks**: 2,314 · **Open issues**: 329 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 74 · **Open PRs**: 117 · **Closed issues**: 293 · **Open issues**: 36 · **Commits**: 6319
+- **Releases**: 157 · **Merged PRs**: 74 · **Open PRs**: 119 · **Closed issues**: 293 · **Open issues**: 36 · **Commits**: 6326
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 4 | 19 | 6 | 22 | 26 |
-| last60d | 2026-10-01 | 10 | 13 | 72 | 54 | 28 | 112 |
-| 90d | 2026-09-01 | 17 | 19 | 93 | 97 | 33 | 205 |
-| last180d | 2026-06-03 | 58 | 37 | 110 | 232 | 36 | 2257 |
-| 360d | 2025-12-05 | 100 | 74 | 117 | 293 | 36 | 6193 |
-| last720d | 2024-12-10 | 100 | 74 | 117 | 293 | 36 | 6319 |
+| 30d | 2026-11-01 | 3 | 4 | 22 | 6 | 20 | 33 |
+| last60d | 2026-10-02 | 10 | 13 | 75 | 54 | 28 | 119 |
+| 90d | 2026-09-02 | 17 | 19 | 95 | 97 | 33 | 212 |
+| last180d | 2026-06-04 | 57 | 37 | 112 | 231 | 36 | 2264 |
+| 360d | 2025-12-06 | 100 | 74 | 119 | 293 | 36 | 6200 |
+| last720d | 2024-12-11 | 100 | 74 | 119 | 293 | 36 | 6326 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for OfficeCLI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:35:57Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:29:59Z._
