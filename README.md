@@ -38,22 +38,22 @@ Total: **267,811** lines of code across **751** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,983 · **Forks**: 2,334 · **Open issues**: 336 · **Contributors**: 23
+- **Stars**: 34,017 · **Forks**: 2,337 · **Open issues**: 337 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 158 · **Merged PRs**: 74 · **Open PRs**: 130 · **Closed issues**: 307 · **Open issues**: 29 · **Commits**: 6330
+- **Releases**: 158 · **Merged PRs**: 74 · **Open PRs**: 130 · **Closed issues**: 307 · **Open issues**: 30 · **Commits**: 6330
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 0 | 30 | 4 | 14 | 31 |
-| last60d | 2026-10-13 | 7 | 6 | 75 | 45 | 22 | 101 |
-| 90d | 2026-09-13 | 15 | 17 | 93 | 94 | 26 | 202 |
-| last180d | 2026-06-15 | 50 | 34 | 122 | 232 | 29 | 1797 |
-| 360d | 2025-12-17 | 100 | 74 | 130 | 307 | 29 | 6204 |
-| last720d | 2024-12-22 | 100 | 74 | 130 | 307 | 29 | 6330 |
+| 30d | 2026-11-13 | 3 | 0 | 30 | 4 | 15 | 13 |
+| last60d | 2026-10-14 | 7 | 6 | 73 | 44 | 23 | 90 |
+| 90d | 2026-09-14 | 15 | 17 | 93 | 91 | 27 | 185 |
+| last180d | 2026-06-16 | 49 | 34 | 122 | 231 | 30 | 1363 |
+| 360d | 2025-12-18 | 100 | 74 | 130 | 307 | 30 | 6204 |
+| last720d | 2024-12-23 | 100 | 74 | 130 | 307 | 30 | 6330 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for OfficeCLI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:52:13Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:50:30Z._
