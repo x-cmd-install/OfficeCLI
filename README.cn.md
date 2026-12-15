@@ -14,15 +14,15 @@ x install OfficeCLI
 
 ## 代码洞察
 
-合计: **267,811** 行代码（覆盖前 5 种语言、共 **751** 个文件）。
+合计: **267,768** 行代码（覆盖前 5 种语言、共 **751** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| CSharp | 197,335 | 69,398 | 17,369 | 371 |
+| CSharp | 197,290 | 69,423 | 17,371 | 371 |
 | Json | 25,890 | 0 | 1 | 156 |
 | Sh | 23,305 | 5,423 | 3,971 | 127 |
 | Python | 16,464 | 3,620 | 2,576 | 88 |
-| JavaScript | 2,206 | 446 | 119 | 9 |
+| JavaScript | 2,206 | 453 | 119 | 9 |
 
 ## 源代码
 
@@ -32,42 +32,42 @@ x install OfficeCLI
 
 ## 发布
 
-- **最新版本**: `v1.0.164` (2026-12-07)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v1.0.165` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 34,040 · **Fork**: 2,340 · **开放 issue**: 338 · **贡献者**: 23
+- **Star**: 34,065 · **Fork**: 2,343 · **开放 issue**: 338 · **贡献者**: 23
 
 ## 累计统计
 
-- **发布数**: 158 · **已合并 PR**: 74 · **开放 PR**: 131 · **已关闭 issue**: 307 · **开放 issue**: 31 · **提交数**: 6330
+- **发布数**: 159 · **已合并 PR**: 74 · **开放 PR**: 129 · **已关闭 issue**: 317 · **开放 issue**: 21 · **提交数**: 6335
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 0 | 31 | 4 | 16 | 13 |
-| last60d | 2026-10-15 | 7 | 6 | 73 | 44 | 24 | 90 |
-| 90d | 2026-09-15 | 14 | 17 | 94 | 87 | 28 | 185 |
-| last180d | 2026-06-17 | 48 | 34 | 123 | 231 | 31 | 1363 |
-| 360d | 2025-12-19 | 100 | 74 | 131 | 307 | 31 | 6204 |
-| last720d | 2024-12-24 | 100 | 74 | 131 | 307 | 31 | 6330 |
+| 30d | 2026-11-15 | 4 | 0 | 29 | 14 | 6 | 18 |
+| last60d | 2026-10-16 | 8 | 6 | 70 | 53 | 14 | 95 |
+| 90d | 2026-09-16 | 15 | 17 | 92 | 97 | 18 | 190 |
+| last180d | 2026-06-18 | 49 | 34 | 121 | 240 | 21 | 1368 |
+| 360d | 2025-12-20 | 100 | 74 | 129 | 317 | 21 | 6209 |
+| last720d | 2024-12-25 | 100 | 74 | 129 | 317 | 21 | 6335 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [officecli-linux-alpine-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-linux-alpine-arm64) | 33.4 MiB | `native/linux/arm64` |
-| [officecli-linux-alpine-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-linux-alpine-x64) | 33.9 MiB | `other` |
-| [officecli-linux-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-linux-arm64) | 33.3 MiB | `native/linux/arm64` |
-| [officecli-linux-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-linux-x64) | 33.9 MiB | `other` |
-| [officecli-mac-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-mac-arm64) | 32.4 MiB | `other` |
-| [officecli-mac-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-mac-x64) | 33.3 MiB | `other` |
-| [officecli-win-arm64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-win-arm64.exe) | 32.5 MiB | `other` |
-| [officecli-win-x64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-win-x64.exe) | 32.0 MiB | `other` |
-| [SHA256SUMS](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/SHA256SUMS) | 710 B | `other` |
+| [officecli-linux-alpine-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-alpine-arm64) | 33.4 MiB | `native/linux/arm64` |
+| [officecli-linux-alpine-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-alpine-x64) | 33.9 MiB | `other` |
+| [officecli-linux-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-arm64) | 33.3 MiB | `native/linux/arm64` |
+| [officecli-linux-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-x64) | 33.9 MiB | `other` |
+| [officecli-mac-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-mac-arm64) | 32.4 MiB | `other` |
+| [officecli-mac-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-mac-x64) | 33.3 MiB | `other` |
+| [officecli-win-arm64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-arm64.exe) | 32.5 MiB | `other` |
+| [officecli-win-x64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-x64.exe) | 32.0 MiB | `other` |
+| [SHA256SUMS](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/SHA256SUMS) | 710 B | `other` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ OfficeCLI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:16:18Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:56:37Z._
