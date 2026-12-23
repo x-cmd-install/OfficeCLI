@@ -14,11 +14,11 @@ x install OfficeCLI
 
 ## Code insight
 
-Total: **267,768** lines of code across **751** files in the top 5 languages.
+Total: **267,773** lines of code across **751** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 197,290 | 69,423 | 17,371 | 371 |
+| CSharp | 197,295 | 69,423 | 17,371 | 371 |
 | Json | 25,890 | 0 | 1 | 156 |
 | Sh | 23,305 | 5,423 | 3,971 | 127 |
 | Python | 16,464 | 3,620 | 2,576 | 88 |
@@ -32,42 +32,42 @@ Total: **267,768** lines of code across **751** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.0.165` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.0.166` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 34,205 · **Forks**: 2,357 · **Open issues**: 345 · **Contributors**: 23
+- **Stars**: 34,224 · **Forks**: 2,354 · **Open issues**: 346 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 159 · **Merged PRs**: 74 · **Open PRs**: 134 · **Closed issues**: 317 · **Open issues**: 28 · **Commits**: 6335
+- **Releases**: 160 · **Merged PRs**: 74 · **Open PRs**: 131 · **Closed issues**: 317 · **Open issues**: 29 · **Commits**: 6341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 0 | 26 | 9 | 13 | 16 |
-| last60d | 2026-10-23 | 7 | 4 | 69 | 39 | 20 | 74 |
-| 90d | 2026-09-23 | 13 | 16 | 91 | 85 | 23 | 164 |
-| last180d | 2026-06-25 | 44 | 34 | 126 | 235 | 28 | 984 |
-| 360d | 2025-12-27 | 100 | 74 | 134 | 317 | 28 | 6209 |
-| last720d | 2025-01-01 | 100 | 74 | 134 | 317 | 28 | 6335 |
+| 30d | 2026-11-23 | 3 | 0 | 21 | 9 | 14 | 22 |
+| last60d | 2026-10-24 | 8 | 4 | 66 | 38 | 21 | 80 |
+| 90d | 2026-09-24 | 14 | 16 | 87 | 81 | 24 | 170 |
+| last180d | 2026-06-26 | 44 | 34 | 123 | 234 | 29 | 990 |
+| 360d | 2025-12-28 | 100 | 74 | 131 | 317 | 29 | 6215 |
+| last720d | 2025-01-02 | 100 | 74 | 131 | 317 | 29 | 6341 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [officecli-linux-alpine-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-alpine-arm64) | 33.4 MiB | `native/linux/arm64` |
-| [officecli-linux-alpine-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-alpine-x64) | 33.9 MiB | `other` |
-| [officecli-linux-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-arm64) | 33.3 MiB | `native/linux/arm64` |
-| [officecli-linux-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-linux-x64) | 33.9 MiB | `other` |
-| [officecli-mac-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-mac-arm64) | 32.4 MiB | `other` |
-| [officecli-mac-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-mac-x64) | 33.3 MiB | `other` |
-| [officecli-win-arm64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-arm64.exe) | 32.5 MiB | `other` |
-| [officecli-win-x64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-x64.exe) | 32.0 MiB | `other` |
-| [SHA256SUMS](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/SHA256SUMS) | 710 B | `other` |
+| [officecli-linux-alpine-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-linux-alpine-arm64) | 33.4 MiB | `native/linux/arm64` |
+| [officecli-linux-alpine-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-linux-alpine-x64) | 33.9 MiB | `other` |
+| [officecli-linux-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-linux-arm64) | 33.3 MiB | `native/linux/arm64` |
+| [officecli-linux-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-linux-x64) | 33.9 MiB | `other` |
+| [officecli-mac-arm64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-mac-arm64) | 32.4 MiB | `other` |
+| [officecli-mac-x64](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-mac-x64) | 33.3 MiB | `other` |
+| [officecli-win-arm64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-win-arm64.exe) | 32.5 MiB | `other` |
+| [officecli-win-x64.exe](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/officecli-win-x64.exe) | 32.0 MiB | `other` |
+| [SHA256SUMS](https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.166/SHA256SUMS) | 710 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for OfficeCLI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:56:29Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:09Z._
