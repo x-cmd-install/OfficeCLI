@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/501901554",
-  "assets_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/501901554/assets",
-  "upload_url": "https://uploads.github.com/repos/iOfficeAI/OfficeCLI/releases/501901554/assets{?name,label}",
-  "html_url": "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.168",
-  "id": 501901554,
+  "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/502062826",
+  "assets_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/502062826/assets",
+  "upload_url": "https://uploads.github.com/repos/iOfficeAI/OfficeCLI/releases/502062826/assets{?name,label}",
+  "html_url": "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.169",
+  "id": 502062826,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORncjDs4d6mjy",
-  "tag_name": "v1.0.168",
+  "node_id": "RE_kwDORncjDs4d7N7q",
+  "tag_name": "v1.0.169",
   "target_commitish": "main",
-  "name": "v1.0.168",
+  "name": "v1.0.169",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-29T05:06:46Z",
-  "updated_at": "2026-12-29T05:15:37Z",
-  "published_at": "2026-12-29T05:15:37Z",
+  "created_at": "2026-12-29T08:01:10Z",
+  "updated_at": "2026-12-29T08:16:54Z",
+  "published_at": "2026-12-29T08:16:54Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974790",
-      "id": 962974790,
-      "node_id": "RA_kwDORncjDs45ZdRG",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747028",
+      "id": 963747028,
+      "node_id": "RA_kwDORncjDs45cZzU",
       "name": "officecli-linux-alpine-arm64",
       "label": "",
       "uploader": {
@@ -66,16 +66,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 35033227,
-      "digest": "sha256:8a084f5f4203f990d1b3b9011c9a9b61de9fb75ef2912845ad6bb80f382e56eb",
-      "download_count": 7,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:51Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-linux-alpine-arm64"
+      "digest": "sha256:8c16f9d6c645acf310ce428c3b1346b781c5830235b7e054755fdf8aa550e8c8",
+      "download_count": 17,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:10:53Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-alpine-arm64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974800",
-      "id": 962974800,
-      "node_id": "RA_kwDORncjDs45ZdRQ",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747030",
+      "id": 963747030,
+      "node_id": "RA_kwDORncjDs45cZzW",
       "name": "officecli-linux-alpine-x64",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 35621883,
-      "digest": "sha256:b35343ac864e5d49fe1e8db852909a618d70fc0c2b33bfa8947ffbbb7b7a2b31",
-      "download_count": 7,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-linux-alpine-x64"
+      "size": 35623419,
+      "digest": "sha256:019ba943c9db0f47bf31359098acd44d3ed26c7627a63d2b9ab18169aafdd302",
+      "download_count": 26,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:11:04Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-alpine-x64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974799",
-      "id": 962974799,
-      "node_id": "RA_kwDORncjDs45ZdRP",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747035",
+      "id": 963747035,
+      "node_id": "RA_kwDORncjDs45cZzb",
       "name": "officecli-linux-arm64",
       "label": "",
       "uploader": {
@@ -138,16 +138,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 34992691,
-      "digest": "sha256:97a407137bb255cfd374fa4eebf6fa95d9e5903a11c8e7aaf3b80ddf9ef1dedb",
-      "download_count": 15,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-linux-arm64"
+      "digest": "sha256:aa09a82969c5ca671cfeff59d524b60d15c5476b6cf701c44bc1d6d964cc60f3",
+      "download_count": 106,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:11:04Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-arm64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974797",
-      "id": 962974797,
-      "node_id": "RA_kwDORncjDs45ZdRN",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747031",
+      "id": 963747031,
+      "node_id": "RA_kwDORncjDs45cZzX",
       "name": "officecli-linux-x64",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 35604625,
-      "digest": "sha256:5b0a99e4dced4629da50bfd5e8d0cdb3c90b78bcb939636164753d094513747c",
-      "download_count": 154,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-linux-x64"
+      "size": 35606161,
+      "digest": "sha256:e3649bbb9123e59fe5cb570374a7a4c5b97b0f268ad61f78f2aa8fc9c13e7435",
+      "download_count": 834,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:11:04Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-x64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974789",
-      "id": 962974789,
-      "node_id": "RA_kwDORncjDs45ZdRF",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747040",
+      "id": 963747040,
+      "node_id": "RA_kwDORncjDs45cZzg",
       "name": "officecli-mac-arm64",
       "label": "",
       "uploader": {
@@ -210,16 +210,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 34028640,
-      "digest": "sha256:333fe8b946263a4e30d69a606c82f9d4dbcb9c01af6c16e70392b2b05cad4853",
-      "download_count": 56,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-mac-arm64"
+      "digest": "sha256:5fe01601bef2292b47aae2e0326c5426edc1353184c82dabf22560a010edaed6",
+      "download_count": 273,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:14:38Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-mac-arm64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974794",
-      "id": 962974794,
-      "node_id": "RA_kwDORncjDs45ZdRK",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747037",
+      "id": 963747037,
+      "node_id": "RA_kwDORncjDs45cZzd",
       "name": "officecli-mac-x64",
       "label": "",
       "uploader": {
@@ -245,17 +245,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 34992176,
-      "digest": "sha256:5722c997ffa8cc6cf8b3351e5a406cd5d576c737b9a0514d8d251c8fcde25a45",
-      "download_count": 7,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-mac-x64"
+      "size": 34994224,
+      "digest": "sha256:3a1220b79321cd9b77205ba81023982ec2f0b1a0ebffb9b97df959d27f8e24cc",
+      "download_count": 36,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:11:03Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-mac-x64"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974791",
-      "id": 962974791,
-      "node_id": "RA_kwDORncjDs45ZdRH",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747029",
+      "id": 963747029,
+      "node_id": "RA_kwDORncjDs45cZzV",
       "name": "officecli-win-arm64.exe",
       "label": "",
       "uploader": {
@@ -282,16 +282,16 @@
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
       "size": 34075633,
-      "digest": "sha256:cb1caf6f4268c74abc14a9c8bd7580eaac5d42a3b9c7292bff22f46f7e43bfe2",
-      "download_count": 20,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:39Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-win-arm64.exe"
+      "digest": "sha256:e69bc33dcffa5f0ac5363f4b95e4751bdc777e8867782939468913ab9db283d0",
+      "download_count": 61,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:10:52Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-arm64.exe"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974843",
-      "id": 962974843,
-      "node_id": "RA_kwDORncjDs45ZdR7",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747113",
+      "id": 963747113,
+      "node_id": "RA_kwDORncjDs45cZ0p",
       "name": "officecli-win-x64.exe",
       "label": "",
       "uploader": {
@@ -318,16 +318,16 @@
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
       "size": 33637349,
-      "digest": "sha256:5af6052cc7529155e18b6ac879132e3a946afa85bfb5e7b40db86c62215c6ab0",
-      "download_count": 407,
-      "created_at": "2026-12-29T05:14:38Z",
-      "updated_at": "2026-12-29T05:14:40Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-win-x64.exe"
+      "digest": "sha256:a6c0bf845b0e3328b3d60290624d30084cd76f1edaad2a19db722acddf820936",
+      "download_count": 2136,
+      "created_at": "2026-12-29T08:10:51Z",
+      "updated_at": "2026-12-29T08:10:53Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-x64.exe"
     },
     {
-      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/962974796",
-      "id": 962974796,
-      "node_id": "RA_kwDORncjDs45ZdRM",
+      "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/assets/963747026",
+      "id": 963747026,
+      "node_id": "RA_kwDORncjDs45cZzS",
       "name": "SHA256SUMS",
       "label": "",
       "uploader": {
@@ -354,14 +354,26 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 710,
-      "digest": "sha256:4c909fd9b55b26d33d7d6bbfff9fe120552d756150507a7f177db33d6550f136",
-      "download_count": 248,
-      "created_at": "2026-12-29T05:14:37Z",
-      "updated_at": "2026-12-29T05:14:37Z",
-      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/SHA256SUMS"
+      "digest": "sha256:a25988a36e1af11756ea439d6097010f9eff619b7f099cb6851a72a9b8ecec52",
+      "download_count": 1190,
+      "created_at": "2026-12-29T08:10:50Z",
+      "updated_at": "2026-12-29T08:10:50Z",
+      "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/SHA256SUMS"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/tarball/v1.0.168",
-  "zipball_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/zipball/v1.0.168",
-  "body": "**Full Changelog**: https://github.com/iOfficeAI/OfficeCLI/compare/v1.0.167...v1.0.168"
+  "tarball_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/tarball/v1.0.169",
+  "zipball_url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/zipball/v1.0.169",
+  "body": "**Full Changelog**: https://github.com/iOfficeAI/OfficeCLI/compare/v1.0.168...v1.0.169",
+  "reactions": {
+    "url": "https://api.github.com/repos/iOfficeAI/OfficeCLI/releases/502062826/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
