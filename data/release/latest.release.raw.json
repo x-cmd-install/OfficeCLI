@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 35033227,
       "digest": "sha256:8c16f9d6c645acf310ce428c3b1346b781c5830235b7e054755fdf8aa550e8c8",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:10:53Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-alpine-arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 35623419,
       "digest": "sha256:019ba943c9db0f47bf31359098acd44d3ed26c7627a63d2b9ab18169aafdd302",
-      "download_count": 26,
+      "download_count": 34,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:11:04Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-alpine-x64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 34992691,
       "digest": "sha256:aa09a82969c5ca671cfeff59d524b60d15c5476b6cf701c44bc1d6d964cc60f3",
-      "download_count": 106,
+      "download_count": 206,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:11:04Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 35606161,
       "digest": "sha256:e3649bbb9123e59fe5cb570374a7a4c5b97b0f268ad61f78f2aa8fc9c13e7435",
-      "download_count": 834,
+      "download_count": 1641,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:11:04Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-linux-x64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 34028640,
       "digest": "sha256:5fe01601bef2292b47aae2e0326c5426edc1353184c82dabf22560a010edaed6",
-      "download_count": 273,
+      "download_count": 538,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:14:38Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-mac-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 34994224,
       "digest": "sha256:3a1220b79321cd9b77205ba81023982ec2f0b1a0ebffb9b97df959d27f8e24cc",
-      "download_count": 36,
+      "download_count": 61,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:11:03Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-mac-x64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 34075633,
       "digest": "sha256:e69bc33dcffa5f0ac5363f4b95e4751bdc777e8867782939468913ab9db283d0",
-      "download_count": 61,
+      "download_count": 109,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:10:52Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-arm64.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33637349,
       "digest": "sha256:a6c0bf845b0e3328b3d60290624d30084cd76f1edaad2a19db722acddf820936",
-      "download_count": 2136,
+      "download_count": 4053,
       "created_at": "2026-12-29T08:10:51Z",
       "updated_at": "2026-12-29T08:10:53Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-x64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 710,
       "digest": "sha256:a25988a36e1af11756ea439d6097010f9eff619b7f099cb6851a72a9b8ecec52",
-      "download_count": 1190,
+      "download_count": 2262,
       "created_at": "2026-12-29T08:10:50Z",
       "updated_at": "2026-12-29T08:10:50Z",
       "browser_download_url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/SHA256SUMS"
